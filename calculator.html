@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="calculator">
+    <p class="js-calculation calculate"></p>
+    <p>
+        <button class="calculator-btn gray-btn" onclick="calculation += '1';
+        console.log(calculation);                                               // result shows in the console
+        document.querySelector('.js-calculation').innerText = calculation;      // result shows on the webpage  
+        ">1</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '2';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">2</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '3';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">3</button>
+
+        <button class="calculator-btn orange-btn" onclick="calculation += ' + ';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">+</button>
+    </p>
+
+    <p>
+        <button class="calculator-btn gray-btn" onclick="calculation += '4';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">4</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '5';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">5</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '6';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">6</button>
+
+        <button class="calculator-btn orange-btn" onclick="calculation += ' - ';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">-</button>
+    </p>
+
+    <p>
+        <button class="calculator-btn gray-btn" onclick="calculation += '7';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">7</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '8';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">8</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '9';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">9</button>
+
+        <button class="calculator-btn orange-btn" onclick="calculation += ' * ';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">*</button>
+    </p>
+
+    <p>
+        <button class="calculator-btn gray-btn" onclick="calculation += '0';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">0</button>
+
+        <button class="calculator-btn gray-btn" onclick="calculation += '.';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">.</button>
+
+        <button class="calculator-btn orange-btn" onclick="calculation = eval(calculation);
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">=</button>
+
+        <button class="calculator-btn orange-btn" onclick="calculation += ' / ';
+        console.log(calculation);
+        document.querySelector('.js-calculation').innerText = calculation;
+        ">/</button>
+    </p>
+
+    <p>
+        <button class="calculator-btn clear-btn" onclick="calculation = '';
+        console.log('Cleared.');
+        document.querySelector('.js-calculation').innerText = '';
+        ">Clear</button>
+    </p>
+
+
+    <script>
+        let calculation ='';
+    </script>
+
+    </div>
+</body>
+</html>
